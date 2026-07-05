@@ -1,0 +1,71 @@
+
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f9ff;
+    }
+
+    .hero-section {
+      background: url('../images/Blue\ Background\ With\ Stethoscope\ Heart\ And\ Ekg\ In\ 3d\ Rendering\,\ Stethoscope\,\ Cardiology\,\ Heart\ Doctor\ Background\ Image\ And\ Wallpaper\ for\ Free\ Download-Picsart-AiImageEnhancer.jpeg') no-repeat center center fixed;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background-size: cover;
+      color: #e3f6ff;
+      min-height: 100vh;
+      position: relative;
+      padding-top: 70px;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0, 42, 79, 0.6);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    .hero-content .btn {
+      margin-top: 2rem;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      border-radius: 50px;
+    }
+.modern-btn {
+  background-color: #ffffff; /* clean white base */
+  color: #1e88e5; /* modern blue */
+  font-weight: 600;
+  border: 1.5px solid #1e88e5;
+  padding: 10px 24px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.modern-btn:hover {
+  background-color: #094c83b0;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3);
+  text-decoration: none;
+  transform: translateY(-1px);
+}

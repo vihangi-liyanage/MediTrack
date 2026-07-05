@@ -1,0 +1,246 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('../images/Best\ hospital\ Internal\ Medicine\ in\ Ranchi-Picsart-AiImageEnhancer.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    color: #e3f6ff; 
+    min-height: 100vh;
+    position: relative;
+    padding-top: 85px; 
+    display: flex;
+    flex-direction: column;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0, 0, 0, 0.62);
+    z-index: -1;
+}
+
+
+.navbar {
+    background: rgba(0, 36, 61, 0.5); 
+    backdrop-filter: blur(8px); 
+    box-shadow: 0 4px 15px rgba(0, 36, 61, 0.5); 
+    border-bottom: 2px solid rgba(174, 226, 255, 0.4);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1030; 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 1.4rem 2rem;
+    min-height: 85px;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+}
+
+/* Navbar brand & links */
+.navbar-brand, .nav-link {
+    color: #aee2ff !important; 
+    font-weight: 600;
+    text-shadow: 0 0 5px rgba(174, 226, 255, 0.7); 
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ffffff !important; 
+    font-weight: 700;
+    text-shadow: 0 0 10px #aee2ff; 
+    background-color: rgba(174, 226, 255, 0.25); 
+    border-radius: 0.5rem; 
+    transition: background-color 0.3s ease, text-shadow 0.3s ease;
+}
+
+#hero {
+    padding: 40px 0;
+    margin: 30px auto;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.08); 
+    backdrop-filter: blur(8px);
+    border-radius: 1.25rem;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37); 
+    border: 1px solid rgba(174, 226, 255, 0.3);
+    text-align: center; 
+}
+
+#hero h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(0, 0, 0, 0.5); 
+}
+
+#hero p {
+    font-size: 1.15rem;
+    color: #aee2ff;
+    text-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.08); 
+    backdrop-filter: blur(8px); 
+    border-radius: 1.25rem;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37); 
+    border: 1px solid rgba(174, 226, 255, 0.3); 
+    padding: 30px;
+    margin-top: 50px; 
+    margin-bottom: 50px;
+}
+
+.form-container h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* General Form Control Styling */
+.form-control, .form-select {
+    background: rgba(255, 255, 255, 0.15); 
+    border: 1px solid rgba(174, 226, 255, 0.4); 
+    color: #e3f6ff;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem; 
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: #aee2ff;
+    box-shadow: 0 0 0 0.25rem rgba(174, 226, 255, 0.3); 
+    color: #ffffff;
+}
+
+/* Placeholder color */
+.form-control::placeholder {
+    color: rgba(227, 246, 255, 0.6);
+}
+
+/* Labels */
+.form-label {
+    color: #aee2ff;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+.table-responsive-glass {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(5px);
+    border-radius: 1.25rem; 
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37); 
+    border: 1px solid rgba(174, 226, 255, 0.3); 
+    overflow-x: auto; 
+    margin-bottom: 50px; 
+}
+
+#patientsSearchResultsTable {
+    width: 100%;
+    margin: 0; 
+    border-collapse: separate; 
+    border-spacing: 0; 
+    color: #e3f6ff; 
+}
+
+#patientsSearchResultsTable thead {
+    background: rgba(0, 36, 61, 0.7); 
+}
+
+#patientsSearchResultsTable th {
+    color: #aee2ff;
+    font-weight: 700;
+    padding: 15px 20px;
+    text-align: left;
+    white-space: nowrap;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+#patientsSearchResultsTable tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+#patientsSearchResultsTable td {
+    padding: 12px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    word-break: break-word;
+}
+
+/* Striped rows */
+#patientsSearchResultsTable.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(255, 255, 255, 0.05); 
+}
+
+/* Hover effect for rows */
+#patientsSearchResultsTable.table-hover tbody tr:hover {
+    background-color: rgba(174, 226, 255, 0.15);
+    cursor: pointer;
+}
+/* Buttons */
+button[type="submit"] {
+  background: linear-gradient(135deg, #48c6ef 0%, #6f86d6 100%);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(72, 198, 239, 0.6);
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  user-select: none;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #6f86d6 0%, #48c6ef 100%);
+  box-shadow: 0 6px 25px rgba(111, 134, 214, 0.8);
+  transform: translateY(-3px);
+}
+
+button[type="submit"]:active {
+  box-shadow: 0 2px 10px rgba(72, 198, 239, 0.4);
+  transform: translateY(0);
+}
+
+button[type="submit"]:disabled {
+  background: #7a8ca6;
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: 0.7;
+}
+
+/* Spinner for loading states */
+.spinner-border-sm {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.5rem;
+}
+
+/* Response Messages (Success/Error/Info) */
+#searchResponseMessage, #updateResponseMessage, #addResponseMessage, #deleteResponseMessage {
+    padding: 1rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+}
+
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-info { color: #17a2b8 !important; }
+
+.alert-success {
+    background-color: rgba(40, 167, 69, 0.2); /* Translucent success background */
+    border-color: rgba(40, 167, 69, 0.5);
+    color: #28a745;
+}
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.2);
+    border-color: rgba(220, 53, 69, 0.5);
+    color: #dc3545;
+}
+.alert-info {
+    background-color: rgba(23, 162, 184, 0.2);
+    border-color: rgba(23, 162, 184, 0.5);
+    color: #17a2b8;
+}
+
